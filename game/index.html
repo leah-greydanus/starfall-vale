@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Starfall Vale — an open world shard hunt</title>
+<style>
+  body { margin: 0; background: #101827; color: #f4f1e6; font-family: system-ui, sans-serif; text-align: center; }
+  #hud { padding: 10px 8px 4px; font-size: 19px; font-weight: 600; }
+  #quest { padding: 2px 8px 8px; font-size: 16px; color: #ffd94d; min-height: 22px; }
+  canvas { background: #79b66a; max-width: 100vw; height: auto; touch-action: none; cursor: crosshair; }
+  #pad button { font-size: 20px; padding: 10px 16px; margin: 3px; border-radius: 10px; border: 0; }
+  p { margin: 8px; color: #cfd8e3; }
+</style>
+</head>
+<body>
+<div id="hud">⭐ Star Shards <span id="shards">0</span>/12 &nbsp; ❤️ <span id="hearts">5</span> &nbsp; 🧭 <span id="place">Ember Village</span></div>
+<div id="quest">Find the 12 Star Shards scattered across the vale. Talk to villagers with E.</div>
+<canvas id="game" width="960" height="600"></canvas>
+<div id="pad">
+  <button data-key="ArrowUp">↑</button><br>
+  <button data-key="ArrowLeft">←</button><button data-key="ArrowDown">↓</button><button data-key="ArrowRight">→</button>
+  <button data-key="KeyE">E Talk</button>
+</div>
+<p>WASD / arrow keys walk, mouse click sets a walking target, E talks, R restarts after winning.
+Cross the river by the bridge, follow the dirt roads to the lake, pine forest, windmill hill and stone circle.</p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
